@@ -1,0 +1,27 @@
+# Local course planning & presenter prep (not for GitHub)
+PLAN.md
+_prompts/
+**/study-notes.md
+**/notes.md
+**/presentation.html
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build & framework outputs
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Logs & OS / editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
