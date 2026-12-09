@@ -13,6 +13,6 @@
 | :---: | :--- | :--- | :--- |
 | **01** | Как работят програмите и интернетът (`Client`, `Server`, `Browser`, `URL`, `HTTPS`, `DNS`) | [`01-how-internet-works/`](./01-how-internet-works) (`study-notes.md`) | _[Скоро]_ |
 | **02** | Инсталация на VS Code и Node.js + основни настройки | [`02-setup-vscode-node/`](./02-setup-vscode-node) (`study-notes.md`) | _[Скоро]_ |
-| **03** | Терминал за начинаещи (`pwd`, `ls`, `cd`, `mkdir`, `rm`) | [`03-terminal-basics/`](./03-terminal-basics) | _[Скоро]_ |
+| **03** | Терминал за начинаещи (`pwd`, `ls`, `cd`, `mkdir`, `rm`) | [`03-terminal-basics/`](./03-terminal-basics) (`study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **04** | Файлови пътища (`./`, `../`, абсолютни) и файлови разширения | [`04-file-paths/`](./04-file-paths) | _[Скоро]_ |
 | **05** | Git & GitHub базов старт (`init`, `add`, `commit`, `push` от ден 1) | [`05-git-github-start/`](./05-git-github-start) | _[Скоро]_ |
