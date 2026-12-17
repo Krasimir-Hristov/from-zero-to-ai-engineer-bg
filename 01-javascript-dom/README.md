@@ -14,3 +14,4 @@
 | **01** | Първият ти JavaScript код с `Node.js` и `console.log` | [`01-console-log/`](./01-console-log) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **02** | Променливи (`const`, `let`, защо без `var`) и Типове данни (`Primitives`, `Reference`, `typeof`) | [`02-variables-and-data-types/`](./02-variables-and-data-types) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **03** | Оператори (`==` vs. `===`, `&&`, `||`, `!`, `Truthy/Falsy` и Тернарен `? :`) | [`03-operators-and-ternary/`](./03-operators-and-ternary) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **04** | Условия (`if / else`, `else if`, Nested `if` и `switch`) | [`04-conditionals-if-switch/`](./04-conditionals-if-switch) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
