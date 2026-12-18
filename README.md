@@ -15,12 +15,12 @@
 
 ---
 
-## Карта на роудмапа (8 части • 145 видеа • 7 мини-проекта)
+## Карта на роудмапа (8 части • 146 видеа • 7 мини-проекта)
 
 | Част | Тема | Папка | Видеа | Мини-проект | YouTube плейлист |
 | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Част 0** | Преди първия ред код | [`00-before-code/`](./00-before-code) | 4 | — | _[Скоро]_ |
-| **Част 1** | JavaScript от нулата + HTML/CSS минимум и DOM | [`01-javascript-dom/`](./01-javascript-dom) | 34 | #1 Интерактивно приложение с публично API (`fetch` + DOM + `localStorage`) | _[Скоро]_ |
+| **Част 1** | JavaScript от нулата + HTML/CSS минимум и DOM | [`01-javascript-dom/`](./01-javascript-dom) | 35 | #1 Интерактивно приложение с публично API (`fetch` + DOM + `localStorage`) | _[Скоро]_ |
 | **Част 2** | TypeScript, ООП и Design Patterns | [`02-typescript-oop/`](./02-typescript-oop) | 10 | #2 Първият ти AI Чатбот (CLI на TypeScript + ООП) | _[Скоро]_ |
 | **Част 3** | Node.js Бекенд, Архитектура, Сигурност и Тестване | [`03-nodejs-backend/`](./03-nodejs-backend) | 19 | #3 AI Chat REST API бекенд (Node.js / TS + Zod + Vitest) | _[Скоро]_ |
 | **Част 4** | Суров SQL, PostgreSQL и Supabase | [`04-postgresql-supabase/`](./04-postgresql-supabase) | 23 | #4 AI Chat API + PostgreSQL / Supabase + RLS | _[Скоро]_ |
