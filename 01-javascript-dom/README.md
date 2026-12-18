@@ -16,3 +16,4 @@
 | **03** | Оператори (`==` vs. `===`, `&&`, `||`, `!`, `Truthy/Falsy` и Тернарен `? :`) | [`03-operators-and-ternary/`](./03-operators-and-ternary) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **04** | Условия (`if / else`, `else if`, Nested `if` и `switch`) | [`04-conditionals-if-switch/`](./04-conditionals-if-switch) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **05** | Цикли в JavaScript: `for` loop, Nested `for`, `continue` и `break` | [`05-for-loop/`](./05-for-loop) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **06** | Цикли в JavaScript: `while` loop, Rate Limit, Infinite Loop и `do...while` | [`06-while-loop/`](./06-while-loop) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
