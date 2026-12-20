@@ -1,4 +1,4 @@
-# Част 1: JavaScript от нулата + HTML/CSS минимум и DOM (35 видеа)
+# Част 1: JavaScript от нулата + HTML/CSS минимум и DOM (36 видеа)
 
 Тук пишем първия си истински код — кратки, концентрирани видеа по 1 концепция, за да минеш основите на JavaScript бързо и да стигнеш до истинските инженерни теми: асинхронен код (`Promise`, `async / await`), работа с браузъра (`DOM`) и първия завършен мини-проект.
 
@@ -17,3 +17,4 @@
 | **04** | Условия (`if / else`, `else if`, Nested `if` и `switch`) | [`04-conditionals-if-switch/`](./04-conditionals-if-switch) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **05** | Цикли в JavaScript: `for` loop, Nested `for`, `continue` и `break` | [`05-for-loop/`](./05-for-loop) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **06** | Цикли в JavaScript: `while` loop, Rate Limit, Infinite Loop и `do...while` | [`06-while-loop/`](./06-while-loop) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **07** | Функции (Ч. 1 — Основи): DRY, `Parameters`, `Default Values`, `return` и Local Scope | [`07-functions-basics/`](./07-functions-basics) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
