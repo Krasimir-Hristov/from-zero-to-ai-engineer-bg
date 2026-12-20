@@ -31,14 +31,14 @@ console.log(addDeclaration(5, 3), addExpression(5, 3), addArrow(5, 3), addShort(
 | :--- | :--- | :--- |
 | **`Function Declaration`** | Класическият синтаксис в JS. Поддържа **Hoisting** (може да се вика преди реда, на който е дефинирана). | Главни функции на най-горно ниво във файла (чете се като вестник — основната логика отгоре, детайлите отдолу). |
 | **`Function Expression`** | Позволява функцията да се прибере в `const` променлива (не може да се презапише случайно). | **Почти никъде вече на ръка** — заменена е от Arrow Function; важно е само да я разпознаваш в стар код. |
-| **`Arrow Function`** (`=>`) | По-кратък, модерен синтаксис в `const`, без капаните на `this` *(отделно видео `#26`)*. | **Стандарт №1** в React, Next.js, TypeScript и Node.js за многоредова логика. |
+| **`Arrow Function`** (`=>`) | По-кратък, модерен синтаксис в `const`, без капаните на `this` *(разглеждаме при Класовете в Част 2 — TypeScript)*. | **Стандарт №1** в React, Next.js, TypeScript и Node.js за многоредова логика. |
 | **1-редов `Arrow`** | Шорткът на Arrow Function с **implicit return** *(скрит return)* — махаш `{}` и думата `return`. | Постоянно за кратки сметки и **callbacks** (напр. при масиви `.map()` / `.filter()`). |
 
 ---
 
 ## 2. `Declaration` срещу `Arrow` — правилото за **Hoisting**
 
-**Function Declaration** може да бъде извикана **преди** реда, на който е написана — това поведение се нарича **Hoisting** *(разглеждаме го в дълбочина във видео `#24`)*. **Arrow Function** и **Function Expression** (тъй като са в `const`) **не могат** да се викат преди реда, на който са създадени:
+**Function Declaration** може да бъде извикана **преди** реда, на който е написана — това поведение се нарича **Hoisting** *(разглеждаме го в дълбочина във видео `#22`)*. **Arrow Function** и **Function Expression** (тъй като са в `const`) **не могат** да се викат преди реда, на който са създадени:
 
 ```js
 sayHi(); // ✅ Работи (Hoisting)
@@ -138,7 +138,7 @@ console.log(`Pure: ${addScorePure(0, 10)}, then: ${addScorePure(0, 10)}`);
 ## 6. 🔥 Реални въпроси от техническо интервю
 
 1. **Каква е основната разлика между `Function Declaration` и `Arrow Function`?**
-   > `Function Declaration` се **hoist-ва** (може да се извика преди реда на дефиниция), докато `Arrow Function` е в променлива (`const`) и хвърля `ReferenceError`, ако я извикаш по-рано. Освен това имат различно поведение за `this` *(видео `#26`)*.
+   > `Function Declaration` се **hoist-ва** (може да се извика преди реда на дефиниция), докато `Arrow Function` е в променлива (`const`) и хвърля `ReferenceError`, ако я извикаш по-рано. Освен това имат различно поведение за `this` *(разглеждаме при Класовете в Част 2 — TypeScript)*.
 2. **Какво е Callback Function и какво е Higher-Order Function?**
    > **Callback** е функция, подадена като аргумент на друга функция, за да бъде извикана по-късно. Функцията, която приема callback (като `processOrder`, `.map()`, `.filter()`, `addEventListener`), се нарича **Higher-Order Function**.
 3. **Защо подаваме `processOrder(101, sendEmail)` без скоби `()` след `sendEmail`?**
