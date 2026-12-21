@@ -19,3 +19,4 @@
 | **06** | Цикли в JavaScript: `while` loop, Rate Limit, Infinite Loop и `do...while` | [`06-while-loop/`](./06-while-loop) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **07** | Функции (Ч. 1 — Основи): DRY, `Parameters`, `Default Values`, `return` и Local Scope | [`07-functions-basics/`](./07-functions-basics) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **08** | Функции (Ч. 2 — Advanced): `Arrow Functions`, `SRP`, `Callbacks`, `Pure Functions` и `Hoisting` | [`08-functions-advanced/`](./08-functions-advanced) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **09** | Debugging във VS Code (`Breakpoints`, `Watch`, `Step Over / Into`, `Call Stack` и `Conditional Breakpoint`) | [`09-debugging-vscode/`](./09-debugging-vscode) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
