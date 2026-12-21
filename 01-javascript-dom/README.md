@@ -20,3 +20,4 @@
 | **07** | Функции (Ч. 1 — Основи): DRY, `Parameters`, `Default Values`, `return` и Local Scope | [`07-functions-basics/`](./07-functions-basics) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **08** | Функции (Ч. 2 — Advanced): `Arrow Functions`, `SRP`, `Callbacks`, `Pure Functions` и `Hoisting` | [`08-functions-advanced/`](./08-functions-advanced) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **09** | Debugging във VS Code (`Breakpoints`, `Watch`, `Step Over / Into`, `Call Stack` и `Conditional Breakpoint`) | [`09-debugging-vscode/`](./09-debugging-vscode) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **10** | Методи за низове (`Strings`): `[]`, `trim`, `toLowerCase`, `Chaining`, `slice`, `replaceAll`, `split` и AI `Regex` (`.test()` / `.match()`) | [`10-string-methods/`](./10-string-methods) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
