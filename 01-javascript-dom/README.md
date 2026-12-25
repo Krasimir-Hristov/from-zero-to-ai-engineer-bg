@@ -22,3 +22,4 @@
 | **09** | Debugging във VS Code (`Breakpoints`, `Watch`, `Step Over / Into`, `Call Stack` и `Conditional Breakpoint`) | [`09-debugging-vscode/`](./09-debugging-vscode) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **10** | Методи за низове (`Strings`): `[]`, `trim`, `toLowerCase`, `Chaining`, `slice`, `replaceAll`, `split` и AI `Regex` (`.test()` / `.match()`) | [`10-string-methods/`](./10-string-methods) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
 | **11** | Числа и `Math`: `Number`, `parseInt`, `parseFloat`, `NaN`, `toFixed`, `0.1 + 0.2` и `Math.random` | [`11-numbers-and-math/`](./11-numbers-and-math) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
+| **12** | Масиви (Ч. 1 — Основи): индекси (`[0]`), `.length`, `for...of`, `push`, `pop`, `includes`, `join`, `unshift`, `shift` и `indexOf` | [`12-arrays-part-1-basics/`](./12-arrays-part-1-basics) (`index.js`, `study-notes.md`, `exercises.md`) | _[Скоро]_ |
