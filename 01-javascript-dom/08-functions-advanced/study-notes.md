@@ -38,7 +38,7 @@ console.log(addDeclaration(5, 3), addExpression(5, 3), addArrow(5, 3), addShort(
 
 ## 2. `Declaration` срещу `Arrow` — правилото за **Hoisting**
 
-**Function Declaration** може да бъде извикана **преди** реда, на който е написана — това поведение се нарича **Hoisting** *(разглеждаме го в дълбочина във видео `#22`)*. **Arrow Function** и **Function Expression** (тъй като са в `const`) **не могат** да се викат преди реда, на който са създадени:
+**Function Declaration** може да бъде извикана **преди** реда, на който е написана — това поведение се нарича **Hoisting** *(разглеждаме го в дълбочина във видео `#24`)*. **Arrow Function** и **Function Expression** (тъй като са в `const`) **не могат** да се викат преди реда, на който са създадени:
 
 ```js
 sayHi(); // ✅ Работи (Hoisting)
